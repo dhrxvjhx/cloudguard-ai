@@ -1,0 +1,8 @@
+.env
+mlruns
+
+mlflow_metrics.py
+mlflow.db
+
+node_modules/
+yarn.lock
