@@ -6,6 +6,8 @@ import authRoutes from './routes/authRoutes';
 import tenantRoutes from './routes/tenantRoutes';
 import policyRoutes from './routes/policyRoutes';
 import scanRoutes from './routes/scanRoutes';
+import findingRoutes from './routes/findingRoutes';
+import complianceRoutes from './routes/complianceRoutes';
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -19,6 +21,8 @@ app.use('/api/v1/auth', authRoutes);
 app.use('/api/v1/tenants', tenantRoutes);
 app.use('/api/v1/policies', policyRoutes);
 app.use('/api/v1/scans', scanRoutes);
+app.use('/api/v1/findings', findingRoutes);
+app.use('/api/v1/compliance', complianceRoutes);
 
 // ── Health check ──────────────────────────────────────────────────────────────
 app.get('/health', (_req, res) => {
